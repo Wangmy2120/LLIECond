@@ -1,0 +1,12 @@
+{
+  "dataset_root": "E:\\WorkSpace\\LLECond\\data\\LOLdataset",
+  "total_pairs": 500,
+  "splits": [
+    "eval15",
+    "our485"
+  ],
+  "ignored_entries": [
+    "__MACOSX"
+  ],
+  "missing_gt": []
+}

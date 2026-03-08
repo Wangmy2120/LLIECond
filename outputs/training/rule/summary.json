@@ -1,0 +1,15 @@
+{
+  "train_pairs": 1,
+  "eval_pairs": 15,
+  "train_labels": [
+    "our485"
+  ],
+  "evaluation": {
+    "pair_count": 15,
+    "mae_mean": 0.2728579640388489,
+    "psnr_mean": 10.727240281736504
+  },
+  "model_path": "E:\\WorkSpace\\LLECond\\outputs\\training\\rule\\model.json",
+  "metrics_path": "E:\\WorkSpace\\LLECond\\outputs\\training\\rule\\metrics.json",
+  "predictions_dir": "E:\\WorkSpace\\LLECond\\outputs\\training\\rule\\predictions"
+}

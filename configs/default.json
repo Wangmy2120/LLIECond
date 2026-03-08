@@ -1,0 +1,18 @@
+{
+  "clusters_per_label": 2,
+  "topk_per_cluster": 1,
+  "max_per_label": 2,
+  "kmeans_max_iters": 25,
+  "llm_min_confidence": 0.5,
+  "enable_llm": true,
+  "weights": {
+    "quality": 0.35,
+    "representativeness": 0.3,
+    "llm": 0.2,
+    "pair_reliability": 0.05,
+    "semantic": 0.05,
+    "consistency": 0.05,
+    "risk_penalty": 0.1,
+    "diversity": 0.15
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "samples": [
+    {
+      "sample_id": "eval15_1",
+      "label": "eval15",
+      "image_path": "data/LOLdataset/eval15/low/1.png",
+      "gt_path": "data/LOLdataset/eval15/high/1.png",
+      "feature": [0.12, 0.18, 0.80, 0.15],
+      "brightness": 0.62,
+      "sharpness": 0.64,
+      "information_density": 0.58,
+      "llm_score": 0.71,
+      "metadata": {
+        "degradation": "noise"
+      }
+    },
+    {
+      "sample_id": "eval15_111",
+      "label": "eval15",
+      "image_path": "data/LOLdataset/eval15/low/111.png",
+      "gt_path": "data/LOLdataset/eval15/high/111.png",
+      "feature": [0.14, 0.22, 0.78, 0.17],
+      "brightness": 0.59,
+      "sharpness": 0.69,
+      "information_density": 0.63,
+      "llm_score": 0.82,
+      "metadata": {
+        "degradation": "noise"
+      }
+    },
+    {
+      "sample_id": "eval15_146",
+      "label": "eval15",
+      "image_path": "data/LOLdataset/eval15/low/146.png",
+      "gt_path": "data/LOLdataset/eval15/high/146.png",
+      "feature": [0.79, 0.72, 0.18, 0.23],
+      "brightness": 0.74,
+      "sharpness": 0.77,
+      "information_density": 0.68,
+      "llm_score": 0.90,
+      "metadata": {
+        "degradation": "backlit"
+      }
+    },
+    {
+      "sample_id": "eval15_179",
+      "label": "eval15",
+      "image_path": "data/LOLdataset/eval15/low/179.png",
+      "gt_path": "data/LOLdataset/eval15/high/179.png",
+      "feature": [0.81, 0.75, 0.21, 0.25],
+      "brightness": 0.71,
+      "sharpness": 0.72,
+      "information_density": 0.66,
+      "llm_score": 0.84,
+      "metadata": {
+        "degradation": "backlit"
+      }
+    },
+    {
+      "sample_id": "our485_344",
+      "label": "our485",
+      "image_path": "data/LOLdataset/our485/low/344.png",
+      "gt_path": "data/LOLdataset/our485/high/344.png",
+      "feature": [0.20, 0.82, 0.11, 0.68],
+      "brightness": 0.55,
+      "sharpness": 0.62,
+      "information_density": 0.61,
+      "llm_score": 0.79,
+      "metadata": {
+        "degradation": "rain"
+      }
+    },
+    {
+      "sample_id": "our485_590",
+      "label": "our485",
+      "image_path": "data/LOLdataset/our485/low/590.png",
+      "gt_path": "data/LOLdataset/our485/high/590.png",
+      "feature": [0.18, 0.79, 0.08, 0.71],
+      "brightness": 0.53,
+      "sharpness": 0.59,
+      "information_density": 0.57,
+      "llm_score": 0.72,
+      "metadata": {
+        "degradation": "rain"
+      }
+    },
+    {
+      "sample_id": "our485_722",
+      "label": "our485",
+      "image_path": "data/LOLdataset/our485/low/722.png",
+      "gt_path": "data/LOLdataset/our485/high/722.png",
+      "feature": [0.73, 0.13, 0.22, 0.81],
+      "brightness": 0.67,
+      "sharpness": 0.74,
+      "information_density": 0.70,
+      "llm_score": 0.88,
+      "metadata": {
+        "degradation": "fog"
+      }
+    },
+    {
+      "sample_id": "our485_773",
+      "label": "our485",
+      "image_path": "data/LOLdataset/our485/low/773.png",
+      "gt_path": "data/LOLdataset/our485/high/773.png",
+      "feature": [0.76, 0.11, 0.25, 0.77],
+      "brightness": 0.63,
+      "sharpness": 0.70,
+      "information_density": 0.73,
+      "llm_score": 0.85,
+      "metadata": {
+        "degradation": "fog"
+      }
+    }
+  ]
+}

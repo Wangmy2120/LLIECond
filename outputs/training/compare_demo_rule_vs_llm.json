@@ -1,0 +1,23 @@
+{
+  "scope": "demo preset training comparison",
+  "rule": {
+    "metrics_path": "E:\\WorkSpace\\LLECond\\outputs\\training\\rule\\metrics.json",
+    "mae_mean": 0.2728579640388489,
+    "psnr_mean": 10.727240281736504
+  },
+  "llm": {
+    "metrics_path": "E:\\WorkSpace\\LLECond\\outputs\\training\\llm\\metrics.json",
+    "mae_mean": 0.36669616401195526,
+    "psnr_mean": 8.371301638302183
+  },
+  "delta": {
+    "mae_mean": 0.09383819997310638,
+    "psnr_mean": -2.3559386434343213
+  },
+  "interpretation": [
+    "当前这组 demo 缓存下，LLM 增强蒸馏训练的 MAE 更高、PSNR 更低。",
+    "这说明当前示例缓存更多是在演示接入链路，而不是已经验证过的最优评审结果。",
+    "下一步应该在真实数据上补更高覆盖率的 LLM 缓存，再比较训练效果。"
+  ]
+}
+
